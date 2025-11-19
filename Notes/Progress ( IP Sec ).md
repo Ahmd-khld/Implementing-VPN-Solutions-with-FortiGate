@@ -256,9 +256,6 @@ cp ~/localfile.txt ~/hq-share/
   * On sender: `python3 -m http.server 8080` then from receiver browse `http://<IP>:8080`.
 * **Robocopy (Windows)** — robust copy tool:
 
-```cmd
-robocopy "C:\FolderToCopy" "\\10.10.10.50\Share" /MIR /Z /W:5 /R:3
-```
 
 * **VMware Shared Folders** — share host filesystem into guest (not recommended to test network-level connectivity).
 
@@ -303,7 +300,7 @@ diagnose sniffer packet port2 'host 10.10.10.50' 4
 ```bash
 ip a
 ping 10.20.20.1
-sudo dhclient -v eth0
+sudo dhclient -v eth0 # To Obtain A new IP From The DHCP Server "DORA"
 ```
 
 ### Windows (PowerShell)
